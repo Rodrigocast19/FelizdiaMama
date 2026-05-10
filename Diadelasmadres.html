@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para la mejor Mamá del Mundo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --lila-claro: #f3e5f5;
+            --lila-medio: #d1c4e9;
+            --lila-fuerte: #9575cd;
+            --blanco: #ffffff;
+            --texto: #4a4a4a;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--blanco);
+            color: var(--texto);
+            scroll-behavior: smooth;
+            overflow-x: hidden; /* Evita scroll horizontal en móviles */
+        }
+
+        /* Menú Responsivo */
+        nav {
+            position: fixed;
+            top: 0; width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 12px 5px;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--lila-fuerte);
+            font-weight: 600;
+            font-size: 0.75rem; /* Más pequeño para que quepa en celulares */
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        section {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 100px 20px 60px 20px;
+            text-align: center;
+        }
+
+        /* PORTADA AJUSTADA (CHAYANNE) */
+        #inicio {
+            background: linear-gradient(rgba(255,255,255,0.2), rgba(255,255,255,0.2)), url('chayanne chiquito.jpg');
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: top center;
+            background-color: white; 
+        }
+
+        .hero-text {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 20px 30px;
+            border-radius: 30px;
+            border: 2px solid var(--lila-medio);
+            margin-top: 150px;
+            width: 90%;
+            max-width: 600px;
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: clamp(2rem, 10vw, 4rem); /* Tamaño dinámico */
+            color: var(--lila-fuerte);
+            line-height: 1.2;
+        }
+
+        /* SECCIÓN MAMÁ */
+        .foto-mama {
+            width: 100%;
+            max-width: 350px;
+            height: auto;
+            border-radius: 20px;
+            border: 8px solid var(--lila-claro);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+
+        /* SECCIÓN CRIATURAS (GRID RESPONSIVO) */
+        #criaturas { background-color: var(--lila-claro); }
+
+        .grid-hijos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            width: 100%;
+            max-width: 1100px;
+            margin-top: 30px;
+        }
+
+        .card-hijo {
+            background: var(--blanco);
+            padding: 12px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .card-hijo img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        /* VIDEOS RESPONSIVOS */
+        .video-container {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            width: 100%;
+            max-width: 800px;
+        }
+
+        .video-wrapper {
+            width: 100%;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+            border: 4px solid var(--lila-medio);
+            background: #000;
+        }
+
+        video { width: 100%; height: auto; display: block; }
+
+        h2 {
+            font-family: 'Dancing Script', cursive;
+            font-size: clamp(2rem, 8vw, 3rem);
+            color: var(--lila-fuerte);
+            margin-bottom: 20px;
+        }
+
+        footer {
+            padding: 30px 10px;
+            background: var(--lila-fuerte);
+            color: white;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        /* AJUSTES EXTRA PARA CELULARES MUY PEQUEÑOS */
+        @media (max-width: 480px) {
+            nav { gap: 8px; }
+            nav a { font-size: 0.65rem; }
+            .hero-text { margin-top: 100px; padding: 15px; }
+            section { padding-top: 80px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#mama">Para Ti</a>
+        <a href="#criaturas">Mis Niños</a>
+        <a href="#video-section">Videos</a>
+    </nav>
+
+    <section id="inicio">
+        <div class="hero-text">
+            <h1>FELIZ DIA A LA MAS GUAPA</h1>
+            <p>De parte de quienes más te aman</p>
+        </div>
+    </section>
+
+    <section id="mama">
+        <h2>Para la Reina</h2>
+        <img src="Mama.JPG" alt="Mamá" class="foto-mama">
+        <p style="max-width: 500px; font-style: italic; padding: 0 10px;">
+            "Gracias por ser nuestra guía, nuestra fuerza y nuestro corazón."
+        </p>
+    </section>
+
+    <section id="criaturas">
+        <h2>Con tus hermosas criaturas</h2>
+        <div class="grid-hijos">
+            <div class="card-hijo">
+                <img src="flor.jpeg" alt="Flor">
+                <p style="font-family: 'Dancing Script'; font-size: 1.8rem; color: var(--lila-fuerte); margin-top: 10px;">Flor</p>
+            </div>
+            <div class="card-hijo">
+                <img src="Javi.jpeg" alt="Javi">
+                <p style="font-family: 'Dancing Script'; font-size: 1.8rem; color: var(--lila-fuerte); margin-top: 10px;">Javi</p>
+            </div>
+            <div class="card-hijo">
+                <img src="Rodrigo.jpeg" alt="Rodrigo">
+                <p style="font-family: 'Dancing Script'; font-size: 1.8rem; color: var(--lila-fuerte); margin-top: 10px;">Rodrigo</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="video-section">
+        <h2>Videos para ti</h2>
+        <div class="video-container">
+            <div class="video-wrapper">
+                <video controls>
+                    <source src="VideoNani.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="video-wrapper">
+                <video controls>
+                    <source src="javivid.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+        <p style="margin-top: 30px; font-weight: 600;">¡Te amamos infinitamente!</p>
+    </section>
+
+    <footer>
+        <p>Hecho con amor para Mamá</p>
+    </footer>
+
+</body>
+</html>
